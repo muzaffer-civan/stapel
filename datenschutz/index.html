@@ -6,14 +6,19 @@
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Datenschutzerklärung · Stapel für macOS</title>
-  <meta name="description" content="Datenschutz bei Stapel für macOS. Lokale Verarbeitung der Zwischenablage, Anheftungen, Löschung, Website und Kontakt.">
-  <link rel="icon" type="image/png" href="../stapel.png">
+  <title>Datenschutzerklärung · C Again für macOS</title>
+  <meta name="description" content="Datenschutz bei C Again für macOS. Lokale Verarbeitung der Zwischenablage, Anheftungen, Löschung, Website und Kontakt.">
+  <link rel="icon" type="image/png" sizes="256x256" href="../stapel.png">
   <link rel="stylesheet" href="../stapel.css">
 </head>
 <body>
 <header id="oben">
-  <a class="brand" href="../"><img src="../stapel.png" width="42" height="42" alt="">Stapel</a>
+  <a class="brand" href="../">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../stapel-logo-weiss.svg">
+      <img src="../stapel-logo.svg" width="155" height="36" alt="C Again">
+    </picture>
+  </a>
   <nav aria-label="Hauptmenü"><a href="../support/">Hilfe</a><a href="../datenschutz/" aria-current="page">Datenschutz</a></nav>
 </header>
 <main class="page">
@@ -21,27 +26,27 @@
   <article>
     <h1>Datenschutzerklärung</h1>
     <p class="meta">Mac-App-Store-Version · Stand <time datetime="2026-12-29">29. Dezember 2026</time></p>
-    <p class="lead">Stapel verarbeitet deinen Verlauf auf deinem Mac. Die App versendet deine Kopien nicht über das Internet und verwendet keine Werbung, Analyse- oder Trackingdienste.</p>
+    <p class="lead"><span class="app-name">C Again</span> verarbeitet deinen Verlauf auf deinem Mac. Die App versendet deine Kopien nicht über das Internet und verwendet keine Werbung, Analyse- oder Trackingdienste.</p>
     <section id="aufnahme">
-      <h2>Wann liest Stapel die Zwischenablage?</h2>
-<p>Erst wenn du „Verlauf starten“ wählst, merkt sich Stapel neue Kopien. Solange die Aufnahme läuft, siehst du zwei gefüllte Quadrate in der Menüleiste. Mit einem Rechtsklick auf das Symbol kannst du die Aufnahme pausieren, fortsetzen oder die App beenden. Eine Pause gilt auch nach dem nächsten Start.</p>
+      <h2>Wann liest <span class="app-name">C Again</span> die Zwischenablage?</h2>
+<p>Erst wenn du „Verlauf starten“ wählst, merkt sich <span class="app-name">C Again</span> neue Kopien. Solange die Aufnahme läuft, siehst du zwei gefüllte Quadrate in der Menüleiste. Mit einem Rechtsklick auf das Symbol kannst du die Aufnahme pausieren, fortsetzen oder die App beenden. Eine Pause gilt auch nach dem nächsten Start. Bei gesperrtem Zugriff zeigt <span class="app-name">C Again</span> ab macOS 15.4 ein Schloss. Sobald der Zugriff wieder erlaubt ist und die Aufnahme läuft, werden nur neue Kopien übernommen.</p>
 <p>Kopien vor der Aktivierung und während einer Pause werden nicht nachträglich aufgenommen. Für die App brauchst du kein eigenes Konto.</p>
     </section>
     <section id="daten">
       <h2>Was speichert die App und wozu?</h2>
 <ul>
-<li><strong>Verlauf.</strong> Stapel merkt sich Klartext, Weblinks und unterstützte Bilder, damit du sie wiederfinden und erneut kopieren kannst. Bilder werden als PNG gespeichert. Kopierte PNG-Bilder können Metadaten enthalten.</li>
+<li><strong>Verlauf.</strong> <span class="app-name">C Again</span> merkt sich Klartext, Weblinks und unterstützte Bilder, damit du sie wiederfinden und erneut kopieren kannst. Bilder werden als PNG gespeichert. Kopierte PNG-Bilder können Metadaten enthalten.</li>
 <li><strong>Zuordnung.</strong> Zum Sortieren, Suchen und Wiedererkennen erhält jeder Eintrag eine interne Kennung, eine Zeitangabe, den Anheftungsstatus und den Namen der aktiven App. Die aktive App ist nicht immer die Quelle der Kopie.</li>
-<li><strong>Einstellungen.</strong> Stapel speichert auf dem Mac, ob du den Verlauf aktiviert oder pausiert hast und welches Kürzel du verwendest. Verschiebst du das Fenster, merkt sich die App seine Position, eine Bildschirmkennung und die sichtbare Arbeitsfläche, um es dort wieder zu öffnen.</li>
+<li><strong>Einstellungen.</strong> <span class="app-name">C Again</span> speichert auf dem Mac, ob du den Verlauf aktiviert oder pausiert hast und welches Kürzel du verwendest. Verschiebst du das Fenster, merkt sich die App seine Position, eine Bildschirmkennung und die sichtbare Arbeitsfläche, um es dort wieder zu öffnen.</li>
 </ul>
-<p>Stapel überspringt Kopien, die mit einer bekannten Markierung als vertraulich, temporär oder geräteübergreifend gekennzeichnet sind. Wenn du einen Eintrag erneut kopierst, weist Stapel macOS an, ihn nur auf diesem Mac bereitzustellen. Andere Apps können den Inhalt über die Systemzwischenablage lesen. Auf die ursprüngliche Kopie in anderen Apps hat Stapel keinen Einfluss.</p>
+<p><span class="app-name">C Again</span> überspringt Kopien, die mit einer bekannten Markierung als vertraulich, temporär oder geräteübergreifend gekennzeichnet sind. Wenn du einen Eintrag erneut kopierst, weist <span class="app-name">C Again</span> macOS an, ihn nur auf diesem Mac bereitzustellen. Andere Apps können den Inhalt über die Systemzwischenablage lesen. Auf die ursprüngliche Kopie in anderen Apps hat <span class="app-name">C Again</span> keinen Einfluss.</p>
 <p class="note"><strong>Bei Passwörtern bitte pausieren.</strong> Manche Programme kennzeichnen sensible Kopien nicht. Solche Inhalte können im Verlauf erscheinen.</p>
     </section>
     <section id="loeschen">
       <h2>Wie lange bleiben deine Kopien erhalten?</h2>
-<p>Der Verlauf umfasst bis zu 100 Einträge mit insgesamt höchstens 80 MiB Nutzdaten einschliesslich der Anheftungen. Bei Platzbedarf entfernt Stapel ältere, nicht angeheftete Einträge. Beim Beenden verwirft die App den gewöhnlichen Verlauf im Arbeitsspeicher.</p>
-<p><strong>Angeheftete Kopien</strong> bleiben mit ihren Zusatzangaben in einer lokalen Datei im geschützten App-Ordner deines Mac. Die Datei hat eingeschränkte Zugriffsrechte und keine eigene Verschlüsselung. Wenn du die Anheftung löst, wird der Eintrag aus der Datei entfernt. Er bleibt im gewöhnlichen Verlauf, bis du ihn löschst, er verdrängt wird oder du Stapel beendest.</p>
-<p><strong>Einzeln löschen.</strong> Klicke mit der rechten Maustaste auf eine Kopie und wähle „Löschen“. Bei einer Anheftung fragt Stapel vorher nach.</p>
+<p>Der Verlauf umfasst bis zu 100 Einträge mit insgesamt höchstens 80 MiB Nutzdaten einschliesslich der Anheftungen. Bei Platzbedarf entfernt <span class="app-name">C Again</span> ältere, nicht angeheftete Einträge. Beim Beenden verwirft die App den gewöhnlichen Verlauf im Arbeitsspeicher.</p>
+<p><strong>Angeheftete Kopien</strong> bleiben mit ihren Zusatzangaben in einer lokalen Datei im geschützten App-Ordner deines Mac. Die Datei hat eingeschränkte Zugriffsrechte und keine eigene Verschlüsselung. Wenn du die Anheftung löst, wird der Eintrag aus der Datei entfernt. Er bleibt im gewöhnlichen Verlauf, bis du ihn löschst, er verdrängt wird oder du <span class="app-name">C Again</span> beendest.</p>
+<p><strong>Einzeln löschen.</strong> Klicke mit der rechten Maustaste auf eine Kopie und wähle „Löschen“. Bei einer Anheftung fragt <span class="app-name">C Again</span> vorher nach.</p>
 <p><strong>Alles löschen.</strong> Öffne über das Zahnrad „Verlauf leeren“ und beziehe gegebenenfalls die Anheftungen ein. Die aktuelle Systemzwischenablage und bereits eingefügte Inhalte bleiben unverändert. Deine Einstellungen bleiben unabhängig davon gespeichert, bis du sie änderst oder die lokalen App-Daten entfernst.</p>
 <p>Wenn du keine weiteren Kopien aufnehmen möchtest, pausiere die Aufnahme oder beende die App. Auf deinen lokalen Verlauf habe ich als Anbieter keinen Zugriff.</p>
     </section>
@@ -53,8 +58,8 @@
     </section>
     <section id="kontakt">
       <h2>Wer ist verantwortlich?</h2>
-<p>Anbieter und Ansprechpartner für Stapel ist <strong>Muzaffer Civan</strong>. Für eine persönliche Nachricht erreichst du mich <a href="https://www.linkedin.com/in/muzaffer-civan/">über LinkedIn</a>. Zum Schreiben kann eine Anmeldung erforderlich sein.</p><p>Wenn du eine persönliche Nachricht schickst, werden dein Profilname, deine Kontaktdaten und deine Angaben zur Bearbeitung der Anfrage verwendet. Bei persönlichen Nachrichten über LinkedIn gilt die <a href="https://www.linkedin.com/legal/privacy-policy">Datenschutzerklärung von LinkedIn</a>. Der Dienst kann Daten auch ausserhalb deines Landes, etwa in den USA, verarbeiten.</p>
-<p>Für allgemeine Fehlerberichte steht zusätzlich das <a href="https://github.com/muzaffer-civan/stapel/issues">öffentliche GitHub-Forum für Stapel</a> zur Verfügung. Dein Benutzername, dein Beitrag und angehängte Dateien sind dort öffentlich sichtbar und können auch nach dem Schliessen eines Beitrags sichtbar bleiben. Veröffentliche dort keine personenbezogenen Angaben, Kopien, Passwörter oder Screenshots mit echten Daten.</p>
+<p>Anbieter und Ansprechpartner für <span class="app-name">C Again</span> ist <strong>Muzaffer Civan</strong>. Für eine persönliche Nachricht erreichst du mich <a href="https://www.linkedin.com/in/muzaffer-civan/">über LinkedIn</a>. Zum Schreiben kann eine Anmeldung erforderlich sein.</p><p>Wenn du eine persönliche Nachricht schickst, werden dein Profilname, deine Kontaktdaten und deine Angaben zur Bearbeitung der Anfrage verwendet. Bei persönlichen Nachrichten über LinkedIn gilt die <a href="https://www.linkedin.com/legal/privacy-policy">Datenschutzerklärung von LinkedIn</a>. Der Dienst kann Daten auch ausserhalb deines Landes, etwa in den USA, verarbeiten.</p>
+<p>Für allgemeine Fehlerberichte steht zusätzlich das <a href="https://github.com/muzaffer-civan/stapel/issues">öffentliche GitHub-Forum für <span class="app-name">C Again</span></a> zur Verfügung. Dein Benutzername, dein Beitrag und angehängte Dateien sind dort öffentlich sichtbar und können auch nach dem Schliessen eines Beitrags sichtbar bleiben. Veröffentliche dort keine personenbezogenen Angaben, Kopien, Passwörter oder Screenshots mit echten Daten.</p>
 <p>Ich bewahre Nachrichten nur so lange auf, wie es für die Bearbeitung, mögliche Rückfragen und gesetzliche Aufbewahrungspflichten erforderlich ist. Für die Speicherung durch die jeweilige Plattform gelten deren eigene Regeln. Eine Anfrage an den Support gibt keinen Zugriff auf deine Zwischenablage.</p>
     </section>
     <section id="rechte">
@@ -64,6 +69,6 @@
     </section>
   </article>
 </main>
-<footer><span>Stapel für macOS</span><a href="../support/#kontakt">Kontakt</a><a href="../datenschutz/">Datenschutz</a><a href="#oben">Nach oben ↑</a></footer>
+<footer><span>C Again für macOS</span><a href="../support/#kontakt">Kontakt</a><a href="../datenschutz/">Datenschutz</a><a href="#oben">Nach oben ↑</a></footer>
 </body>
 </html>

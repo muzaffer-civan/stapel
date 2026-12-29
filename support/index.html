@@ -6,14 +6,19 @@
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Hilfe &amp; Support · Stapel für macOS</title>
-  <meta name="description" content="So nutzt du Stapel auf dem Mac. Hilfe zu Tastenkürzeln, Aufnahmepause, Bildern und angehefteten Einträgen.">
-  <link rel="icon" type="image/png" href="../stapel.png">
+  <title>Hilfe &amp; Support · C Again für macOS</title>
+  <meta name="description" content="So nutzt du C Again auf dem Mac. Hilfe zu Tastenkürzeln, Aufnahmepause, Bildern und angehefteten Einträgen.">
+  <link rel="icon" type="image/png" sizes="256x256" href="../stapel.png">
   <link rel="stylesheet" href="../stapel.css">
 </head>
 <body>
 <header id="oben">
-  <a class="brand" href="../"><img src="../stapel.png" width="42" height="42" alt="">Stapel</a>
+  <a class="brand" href="../">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../stapel-logo-weiss.svg">
+      <img src="../stapel-logo.svg" width="155" height="36" alt="C Again">
+    </picture>
+  </a>
   <nav aria-label="Hauptmenü"><a href="../support/" aria-current="page">Hilfe</a><a href="../datenschutz/">Datenschutz</a></nav>
 </header>
 <main class="page">
@@ -21,13 +26,13 @@
   <article>
     <h1>Hilfe &amp; Support</h1>
     <p class="meta">Mac-App-Store-Version · ab macOS 14</p>
-    <p class="lead">Stapel verwaltet deine Zwischenablage in der Menüleiste. Klicke auf die zwei überlappenden Quadrate, um den Verlauf zu öffnen.</p>
+    <p class="lead"><span class="app-name">C Again</span> verwaltet deine Zwischenablage in der Menüleiste. Klicke auf die zwei überlappenden Quadrate, um den Verlauf zu öffnen.</p>
     <section id="start">
       <h2>Die vorletzte Kopie einsetzen</h2>
 <ol>
 <li>Wähle beim ersten Öffnen „Verlauf starten“. Erlaube den Zugriff auf die Zwischenablage, falls macOS dich fragt.</li>
 <li>Kopiere zum Ausprobieren „Montag“, warte eine Sekunde und kopiere danach „Dienstag“.</li>
-<li>Öffne den Verlauf mit <kbd>⌃⌥V</kbd> (Control, Option und V). „Montag“ ist bereits ausgewählt. Drücke die Eingabetaste.</li>
+<li>Öffne den Verlauf mit <kbd>⌃⌥V</kbd> (Control, Option und V). „Dienstag“ ist als neuester Eintrag markiert. Wähle mit <kbd>↓</kbd> „Montag“ aus und drücke die Eingabetaste.</li>
 <li>Wechsle in dein Textfeld und setze „Montag“ mit <kbd>⌘V</kbd> ein.</li>
 </ol>
 <p>Du kannst auch nach einem Text oder App-Namen suchen und den gewünschten Eintrag anklicken. So kopierst du ihn erneut.</p>
@@ -49,22 +54,23 @@
       <h2>Häufige Fragen</h2>
 <details open>
   <summary>Warum fehlt eine Kopie?</summary>
-  <p>Leere das Suchfeld, wähle „Alle“ und prüfe das Menüleistensymbol. Zwei gefüllte Quadrate zeigen die laufende Aufnahme. Bei einem Pausensymbol kannst du mit einem Rechtsklick fortsetzen. Prüfe bei gesperrtem Zugriff die Freigabe der Zwischenablage für Stapel in den Systemeinstellungen.</p>
-  <p>Kopien vor dem Start oder während einer Pause werden ausgelassen. Sehr schnell aufeinanderfolgende Kopien können sich überschreiben. Wenn mehrere Objekte kopiert werden, übernimmt Stapel höchstens das erste und berücksichtigt Ausschlussmarkierungen aller Objekte.</p>
+  <p>Leere das Suchfeld, wähle „Alle“ und prüfe das Menüleistensymbol. Zwei gefüllte Quadrate zeigen die laufende Aufnahme. Bei einem Pausensymbol kannst du mit einem Rechtsklick fortsetzen. Ein Schloss zeigt an, dass macOS den Zugriff blockiert. Erlaube <span class="app-name">C Again</span> in den Systemeinstellungen den Zugriff auf die Zwischenablage. Sobald du wieder zwei gefüllte Quadrate siehst, kopiere den Inhalt erneut.</p>
+  <p>Kopien vor dem Start oder während einer Pause werden ausgelassen. Sehr schnell aufeinanderfolgende Kopien können sich überschreiben. Wenn mehrere Objekte kopiert werden, übernimmt <span class="app-name">C Again</span> höchstens das erste und berücksichtigt Ausschlussmarkierungen aller Objekte.</p>
 </details>
 <details>
   <summary>Wie übernehme ich Bilder?</summary>
-  <p>Kopiere die Bildinhalte, zum Beispiel aus der App Vorschau. Eine Datei im Finder ist ein Verweis. Stapel unterstützt PNG, TIFF, JPEG und HEIC. Überprüfe das Bild mit <kbd>⌘Y</kbd>. Setze es anschliessend in einer App ein, die Bilder unterstützt.</p>
+  <p>Kopiere die Bildinhalte, zum Beispiel aus der App Vorschau. Eine Datei im Finder ist ein Verweis. <span class="app-name">C Again</span> unterstützt PNG, TIFF, JPEG und HEIC. Überprüfe das Bild mit <kbd>⌘Y</kbd>. Setze es anschliessend in einer App ein, die Bilder unterstützt.</p>
 </details>
 <details>
-  <summary>Welche Grössen sind möglich?</summary>
-  <p>Der Verlauf umfasst bis zu 100 Einträge und insgesamt 80 MiB Nutzdaten. Anheftungen zählen dazu. Bei Platzmangel löse oder lösche eine Anheftung.</p>
-  <p>Stapel unterstützt Klartext und Weblinks bis 1 MiB. Für ein Bild gelten 120 MiB Eingangsdaten, 24 Megapixel, maximal 16.384 Pixel pro Kante und 20 MiB für die gespeicherte PNG-Kopie.</p>
+  <summary>Wie viel Platz belegt mein Verlauf?</summary>
+  <p>Öffne über das Zahnrad die Einstellungen. Unter „Speicherbelegung“ siehst du die Anzahl und Gesamtgrösse aller Kopien. <span class="app-name">C Again</span> zeigt dir auch, wie viele davon angeheftet sind und wie viel Platz sie belegen.</p>
+  <p>Der Verlauf umfasst bis zu 100 Einträge und insgesamt 80 MiB Nutzdaten (rund 83,9 MB). Anheftungen zählen dazu. Bei Platzmangel löse oder lösche eine Anheftung.</p>
+  <p><span class="app-name">C Again</span> unterstützt Klartext und Weblinks bis 1 MiB. Für ein Bild gelten 120 MiB Eingangsdaten, 24 Megapixel, maximal 16.384 Pixel pro Kante und 20 MiB für die gespeicherte PNG-Kopie.</p>
 </details>
 <details>
   <summary>Wie behalte oder lösche ich Einträge?</summary>
-  <p>Beim Beenden bleiben nur angeheftete Kopien erhalten. Mit <kbd>⌘P</kbd> heftest du sie an oder löst sie. Lösche einzelne Einträge per Rechtsklick. Unter „Einstellungen“ kannst du den gesamten Verlauf leeren und dabei Anheftungen wahlweise behalten.</p>
-  <p>Die aktuelle Systemzwischenablage bleibt beim Leeren des Verlaufs unverändert.</p>
+  <p>Beim Beenden bleiben nur angeheftete Kopien erhalten. Mit <kbd>⌘P</kbd> heftest du sie an oder löst sie. Lösche einzelne Einträge per Rechtsklick.</p>
+  <p>Wähle in den Einstellungen „Verlauf leeren …“. Für jede Option siehst du vor dem Bestätigen, wie viele Einträge du löschst und wie viel Platz im Verlauf frei wird. Du kannst Anheftungen behalten oder mitlöschen. Die aktuelle Systemzwischenablage bleibt unverändert.</p>
 </details>
 <details>
   <summary>Wie pausiere ich vor vertraulichen Kopien?</summary>
@@ -74,13 +80,13 @@
     </section>
     <section id="kontakt">
       <h2>Noch eine Frage?</h2>
-<p>Anbieter und Ansprechpartner für Stapel ist <strong>Muzaffer Civan</strong>. Für eine persönliche Nachricht erreichst du mich <a href="https://www.linkedin.com/in/muzaffer-civan/">über LinkedIn</a>. Zum Schreiben kann eine Anmeldung erforderlich sein.</p>
-<p>Für allgemeine Fragen und Fehlerberichte kannst du <a href="https://github.com/muzaffer-civan/stapel/issues">die GitHub-Issues für Stapel</a> nutzen. Hilfreich sind die Versionen von macOS und Stapel und ein Beispiel, mit dem sich das Problem nachstellen lässt.</p>
+<p>Anbieter und Ansprechpartner für <span class="app-name">C Again</span> ist <strong>Muzaffer Civan</strong>. Für eine persönliche Nachricht erreichst du mich <a href="https://www.linkedin.com/in/muzaffer-civan/">über LinkedIn</a>. Zum Schreiben kann eine Anmeldung erforderlich sein.</p>
+<p>Für allgemeine Fragen und Fehlerberichte kannst du <a href="https://github.com/muzaffer-civan/stapel/issues">die GitHub-Issues für <span class="app-name">C Again</span></a> nutzen. Hilfreich sind die Versionen von macOS und <span class="app-name">C Again</span> und ein Beispiel, mit dem sich das Problem nachstellen lässt.</p>
 <p class="note"><strong>GitHub-Issues sind öffentlich.</strong> Poste keine persönlichen Daten, echten Zwischenablage-Inhalte, Passwörter oder vertraulichen Bildschirmfotos. Nutze für Datenschutzanfragen eine persönliche Nachricht.</p>
-<p><a href="../datenschutz/">Wie Stapel mit deinen Daten umgeht</a></p>
+<p><a href="../datenschutz/">Wie <span class="app-name">C Again</span> mit deinen Daten umgeht</a></p>
     </section>
   </article>
 </main>
-<footer><span>Stapel für macOS</span><a href="../support/#kontakt">Kontakt</a><a href="../datenschutz/">Datenschutz</a><a href="#oben">Nach oben ↑</a></footer>
+<footer><span>C Again für macOS</span><a href="../support/#kontakt">Kontakt</a><a href="../datenschutz/">Datenschutz</a><a href="#oben">Nach oben ↑</a></footer>
 </body>
 </html>
